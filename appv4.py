@@ -19,7 +19,7 @@ st.title("Tone-Nail")
 st.subheader("Match your guitar tone to any reference!")
 
 st.info("""
-**How to use ToNe-Ail**
+**How to use Tone-Nail**
 
 1. Add a **reference tone**  
    Upload a clip or record one.
@@ -414,3 +414,4 @@ if st.button("Submit Feedback"):
     except Exception as e:
         st.error(f"Error sending feedback: {e}")
 
+st.caption('Coming soon: pedal detection & effects analysis...')
